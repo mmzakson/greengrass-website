@@ -127,7 +127,7 @@ export default function Footer() {
               <span className="material-symbols-outlined text-[16px]">
                 verified_user
               </span>
-              ATOL &amp; IATA Accredited
+              NCAA &amp; IATA Accredited
             </span>
           </div>
         </div>
