@@ -1,4 +1,5 @@
 import SiteLink from "./SiteLink";
+import { LOGO_URL } from "../routes";
 
 export default function Footer() {
   return (
@@ -8,16 +9,9 @@ export default function Footer() {
           <div className="lg:col-span-4 flex flex-col gap-space-md">
             <div className="flex items-center gap-space-sm">
               <img
-                src="https://lh3.googleusercontent.com/aida/ALJJyrDTc0j1wD5tAMJFc8gaHbu8w03sWso1Ae2ihdK6wKz8wgdvkheUf0Nn7ltrexcIy6N_yDMkcFuWH-m9v6jKPII28ffx4E0yHI0LJdUipRFbox45Bqyh00XgezErh6O5AkiyQoluve2ZLrnckgpri0E4d_-GSl_ClQ552oIM5zsRhnbh3nvvFDXcNDjpjKtnREseM75w_Tm7XaV1pGmSV5IGJdyF3xSCFXhTSyEJ-Tc"
-                alt={"GreenGrass Travels & Tours Ltd"}
-                className="h-12 w-auto object-contain"
-                style={{
-                  background: "transparent",
-                  mixBlendMode: "multiply",
-                  height: "74px",
-                  maxHeight: "74px",
-                  width: "auto",
-                }}
+                src={LOGO_URL}
+                alt="GreenGrass Travels & Tours Ltd"
+                className="h-16 w-auto object-contain"
               />
             </div>
             <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
@@ -30,7 +24,7 @@ export default function Footer() {
               <span className="material-symbols-outlined text-[18px] text-secondary">
                 verified
               </span>
-              <span>Official Licensed Agency • Nusuk Registered Partner</span>
+              <span>Official Licensed Agency</span>
             </div>
           </div>
           <div className="lg:col-span-2 flex flex-col gap-space-md">
@@ -60,14 +54,14 @@ export default function Footer() {
           </div>
           <div className="lg:col-span-3 flex flex-col gap-space-md">
             <h3 className="font-headline-sm text-headline-sm text-primary">
-              Ground Assistance
+              Contact Us
             </h3>
             <ul className="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant">
               <li className="flex items-start gap-space-xs">
                 <span className="material-symbols-outlined text-[18px] text-secondary mt-0.5">
                   call
                 </span>
-                <span>+966 12 555 8899 / +44 20 7946 0912</span>
+                <span>+234 80 8673 0455 / +234 810 789 0560</span>
               </li>
               <li className="flex items-start gap-space-xs">
                 <span className="material-symbols-outlined text-[18px] text-secondary mt-0.5">
@@ -75,9 +69,9 @@ export default function Footer() {
                 </span>
                 <a
                   className="hover:text-primary transition-colors"
-                  href="https://wa.me/966501234567"
+                  href="https://wa.me/2347037883754"
                 >
-                  WhatsApp Concierge: +966 50 123 4567
+                  WhatsApp Contact: +234 70 3788 3754
                 </a>
               </li>
               <li className="flex items-start gap-space-xs">
@@ -88,21 +82,12 @@ export default function Footer() {
                   className="hover:text-primary transition-colors"
                   href="mailto:concierge@sacredhorizons.com"
                 >
-                  concierge@sacredhorizons.com
+                  greengrasstravelandtour@gmail.com
                 </a>
-              </li>
-              <li className="flex items-start gap-space-xs">
-                <span className="material-symbols-outlined text-[18px] text-secondary mt-0.5">
-                  location_on
-                </span>
-                <span>
-                  Abraj Al-Bait, Clock Tower, Makkah • Berkeley Square, Mayfair,
-                  London
-                </span>
               </li>
             </ul>
           </div>
-          <div className="lg:col-span-3 flex flex-col gap-space-md">
+          {/* <div className="lg:col-span-3 flex flex-col gap-space-md">
             <h3 className="font-headline-sm text-headline-sm text-primary">
               Guidance &amp; Compliance
             </h3>
@@ -131,12 +116,11 @@ export default function Footer() {
                 </SiteLink>
               </li>
             </ul>
-          </div>
+          </div> */}
         </div>
         <div className="mt-margin pt-space-md border-t border-outline-variant/30 flex flex-col sm:flex-row items-center justify-between gap-space-md text-center sm:text-left">
           <div className="font-body-sm text-body-sm text-on-surface-variant">
             © 2025 GreenGrass Travels &amp; Tours Ltd. All rights reserved.
-            Registered with Ministry of Hajj &amp; Umrah (Lic. #HU-883492).
           </div>
           <div className="flex items-center gap-space-md font-label-sm text-label-sm text-secondary">
             <span className="inline-flex items-center gap-1">

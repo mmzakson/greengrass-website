@@ -16,7 +16,7 @@ export default function QuickEnquiry() {
       <div className="absolute inset-0 opacity-5 bg-[radial-gradient(#fed88b_1px,transparent_1px)] [background-size:24px_24px]"></div>
       <div className="relative z-10 max-w-7xl mx-auto px-margin">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
-          <div className="lg:col-span-6 flex flex-col gap-space-md">
+          {/* <div className="lg:col-span-6 flex flex-col gap-space-md">
             <div className="inline-flex items-center gap-space-xs self-start px-space-md py-1 rounded bg-secondary/30 text-secondary-fixed text-label-sm font-label-sm uppercase tracking-wider">
               Personalised Concierge
             </div>
@@ -75,7 +75,7 @@ export default function QuickEnquiry() {
                 </div>
               </div>
             </div>
-          </div>
+          </div> */}
           <div className="lg:col-span-6">
             <div className="bg-surface-container-lowest text-on-surface p-space-lg lg:p-space-xl rounded shadow-xl">
               <div className="mb-space-md">

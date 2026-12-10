@@ -32,15 +32,7 @@ export default function Header() {
             <img
               src={LOGO_URL}
               alt="GreenGrass Travels & Tours Ltd"
-              className="h-12 w-auto object-contain"
-              style={{
-                background: "transparent",
-                mixBlendMode: "multiply",
-                height: "112px",
-                maxHeight: "112px",
-                width: "112px",
-                objectFit: "contain",
-              }}
+              className="h-16 w-auto object-contain"
             />
           </Link>
           <nav className="hidden xl:flex items-center gap-space-lg h-full">

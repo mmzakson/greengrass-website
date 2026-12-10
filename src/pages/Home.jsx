@@ -1,5 +1,6 @@
 import usePageTitle from "../hooks/usePageTitle";
 import Hero from "../sections/home/Hero";
+import TrustHighlights from "../sections/home/TrustHighlights";
 import CompanyIntroduction from "../sections/home/CompanyIntroduction";
 import FeaturedServices from "../sections/home/FeaturedServices";
 import FeaturedHajjPackages from "../sections/home/FeaturedHajjPackages";
@@ -16,6 +17,7 @@ export default function Home() {
   return (
     <div className="flex flex-col w-full">
       <Hero />
+      <TrustHighlights />
       <CompanyIntroduction />
       <FeaturedServices />
       <FeaturedHajjPackages />
