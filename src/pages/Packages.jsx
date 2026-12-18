@@ -17,7 +17,6 @@ export default function Packages() {
       <PackagesHero />
       <PackageCatalog category={category} setCategory={setCategory} />
       <RamadanUmrahPackages category={category} />
-      <PackageComparisonHighlights />
       <WhatIsCommonlyIncluded />
       <ImportantPackageInformationCompliance />
       <FaqPreview />
